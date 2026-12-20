@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="[[https://media.giphy.com/media/8gJ28HfjAkc9y/giphy.gif](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NnAzbjdpZWZ3aHhkZHF1YmMweWxyajJ1c3hrNTdtMnQzNXZuZTE3MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zgduo4kWRRDVK/giphy.gif)](https://giphy.com/gifs/creative-coding-programming-zgduo4kWRRDVK)" width="250" alt="GIF" />
+<img src="https://media.giphy.com/media/8gJ28HfjAkc9y/giphy.gif" width="350" alt="GIF" />
 
 <h1>Mohammed Zrirake</h1>
 
 <p>
-  Welcome <br>
+  🌱 I'm currently learning new features and web frameworks<br>
   📫 How to reach me:<br>
   mohamed.zrirake@gmail.com
 </p>
